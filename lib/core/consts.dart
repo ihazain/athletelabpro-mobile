@@ -210,6 +210,9 @@ const GITHUB_ISSUES_MAX_URL_LENGTH = 6500;
 const CONTACT_EMAIL = 'team@zrlab.pro';
 const COMPANY_URL = 'https://zrlab.pro';
 
+/// The public source code of the app (AGPL, condition of the app store exception)
+const SOURCE_URL = 'https://github.com/ihazain/athletelabpro-mobile';
+
 /// Request form on the server, relative to the server URL
 const REQUEST_PATH = 'teams/demo';
 

@@ -2514,7 +2514,7 @@
   "@aboutCompanyTitle": {"description": "Opens the company website"},
   "aboutSourceTitle": "Source code",
   "@aboutSourceTitle": {"description": "Section title on the about page"},
-  "aboutSourceText": "This app is free software under the GNU Affero General Public License v3, based on the wger project. Write to team@zrlab.pro to receive the complete source code of the version you use.",
+  "aboutSourceText": "This app is free software under the GNU Affero General Public License v3 with an app store exception, based on the wger project. The complete source code is public on GitHub.",
   "@aboutSourceText": {"description": "License note on the about page"},
   "aboutSourceRequest": "Request the source code",
   "@aboutSourceRequest": {"description": "Opens an email asking for the source code"},

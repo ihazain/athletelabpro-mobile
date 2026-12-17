@@ -1317,7 +1317,7 @@
     "aboutEmailTitle": "Schreib uns",
     "aboutCompanyTitle": "Über ZR Lab Pro",
     "aboutSourceTitle": "Quellcode",
-    "aboutSourceText": "Diese App ist freie Software unter der GNU Affero General Public License v3 und basiert auf dem Projekt wger. Schreib an team@zrlab.pro, um den vollständigen Quellcode deiner Version zu erhalten.",
+    "aboutSourceText": "Diese App ist freie Software unter der GNU Affero General Public License v3 mit einer Ausnahme für App-Stores und basiert auf dem Projekt wger. Der vollständige Quellcode ist öffentlich auf GitHub.",
     "aboutSourceRequest": "Quellcode anfordern",
     "aboutLegalTitle": "Rechtliches",
     "aboutTermsTitle": "Nutzungsbedingungen",

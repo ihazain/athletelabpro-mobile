@@ -167,12 +167,10 @@ class AboutPage extends ConsumerWidget {
               _link(
                 context,
                 icon: Icons.code,
-                title: i18n.aboutSourceRequest,
-                subtitle: CONTACT_EMAIL,
-                onTap: () => launchURL(
-                  _mailto('$BRAND_NAME: Source code request', versions),
-                  context,
-                ),
+                key: const ValueKey('about-source'),
+                title: i18n.aboutSourceListTitle,
+                subtitle: 'github.com/ihazain/athletelabpro-mobile',
+                onTap: () => launchURL(SOURCE_URL, context),
               ),
 
               _buildSectionSpacer(),
